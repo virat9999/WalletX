@@ -1,0 +1,118 @@
+[
+  {
+    "id": "act_001",
+    "user_id": "usr_002",
+    "type": "login",
+    "description": "Logged in from Chrome on Windows",
+    "timestamp": "2024-04-10T09:00:00",
+    "ip_address": "192.168.1.105"
+  },
+  {
+    "id": "act_002",
+    "user_id": "usr_002",
+    "type": "transaction",
+    "description": "Sent \u00e2\u201a\u00b915,000 to Priya Patel",
+    "timestamp": "2024-04-01T10:30:00",
+    "reference_id": "txn_001"
+  },
+  {
+    "id": "act_003",
+    "user_id": "usr_002",
+    "type": "wallet_created",
+    "description": "Created new BTC wallet (WX-7845-2911)",
+    "timestamp": "2024-02-21T10:30:00"
+  },
+  {
+    "id": "act_004",
+    "user_id": "usr_002",
+    "type": "request_received",
+    "description": "Received request for \u00e2\u201a\u00b93,000 from Priya Patel",
+    "timestamp": "2024-04-10T09:30:00"
+  },
+  {
+    "id": "act_005",
+    "user_id": "usr_002",
+    "type": "profile_update",
+    "description": "Updated phone number",
+    "timestamp": "2024-03-15T16:20:00"
+  },
+  {
+    "id": "act_006",
+    "user_id": "usr_003",
+    "type": "login",
+    "description": "Logged in from Safari on macOS",
+    "timestamp": "2024-04-10T08:30:00",
+    "ip_address": "192.168.1.110"
+  },
+  {
+    "id": "act_007",
+    "user_id": "usr_003",
+    "type": "transaction",
+    "description": "Received 0.05 BTC from Rahul Sharma",
+    "timestamp": "2024-04-03T09:15:00",
+    "reference_id": "txn_003"
+  },
+  {
+    "id": "act_57168172",
+    "user_id": "usr_001",
+    "type": "login",
+    "description": "Logged in successfully",
+    "timestamp": "2026-04-10T21:52:18"
+  },
+  {
+    "id": "act_221cef8c",
+    "user_id": "usr_001",
+    "type": "wallet_created",
+    "description": "Created new INR wallet (WX-B714-3A40)",
+    "timestamp": "2026-04-10T21:52:49"
+  },
+  {
+    "id": "act_abab12a7",
+    "user_id": "usr_001",
+    "type": "wallet_created",
+    "description": "Created new INR wallet (WX-2473-41F8)",
+    "timestamp": "2026-04-10T21:59:01"
+  },
+  {
+    "id": "act_16e3b370",
+    "user_id": "usr_001",
+    "type": "login",
+    "description": "Logged in successfully",
+    "timestamp": "2026-04-10T22:06:26"
+  },
+  {
+    "id": "act_feaa35a6",
+    "user_id": "usr_001",
+    "type": "login",
+    "description": "Logged in successfully",
+    "timestamp": "2026-04-10T22:08:12"
+  },
+  {
+    "id": "act_b6e8446f",
+    "user_id": "usr_001",
+    "type": "login",
+    "description": "Logged in successfully",
+    "timestamp": "2026-04-10T22:22:22"
+  },
+  {
+    "id": "act_4a9f72bb",
+    "user_id": "usr_001",
+    "type": "login",
+    "description": "Logged in successfully",
+    "timestamp": "2026-04-10T22:28:36"
+  },
+  {
+    "id": "act_b3a64ac6",
+    "user_id": "usr_001",
+    "type": "login",
+    "description": "Logged in successfully",
+    "timestamp": "2026-04-10T22:38:36"
+  },
+  {
+    "id": "act_ed58030c",
+    "user_id": "usr_001",
+    "type": "wallet_created",
+    "description": "Created new BTC wallet (WX-FF6E-7161)",
+    "timestamp": "2026-04-10T22:40:39"
+  }
+]
