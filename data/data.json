@@ -1,0 +1,176 @@
+{
+  "balance": 10000,
+  "user": {
+    "name": "Virat",
+    "phone": "+91-9999999999",
+    "email": "virat@walletx.com",
+    "upi_id": "virat@walletx"
+  },
+  "transactions": [
+    {
+      "id": "txn_001",
+      "type": "received",
+      "amount": 5000,
+      "from": "Praneeth",
+      "to": "Virat",
+      "description": "Lunch payment",
+      "category": "Food",
+      "timestamp": "2026-04-10T14:30:00",
+      "status": "completed"
+    },
+    {
+      "id": "txn_002",
+      "type": "sent",
+      "amount": 1200,
+      "from": "Virat",
+      "to": "Sailasya",
+      "description": "Movie tickets",
+      "category": "Entertainment",
+      "timestamp": "2026-04-09T19:15:00",
+      "status": "completed"
+    },
+    {
+      "id": "txn_003",
+      "type": "recharge",
+      "amount": 299,
+      "provider": "Airtel",
+      "number": "9999999999",
+      "description": "Mobile recharge",
+      "timestamp": "2026-04-08T10:00:00",
+      "status": "completed"
+    }
+  ],
+  "recharges": [
+    {
+      "id": "rec_001",
+      "type": "mobile",
+      "number": "9999999999",
+      "operator": "Airtel",
+      "amount": 299,
+      "plan": "Unlimited 28 Days",
+      "timestamp": "2026-04-08T10:00:00",
+      "status": "success"
+    }
+  ],
+  "bills": [
+    {
+      "id": "bill_001",
+      "type": "electricity",
+      "provider": "TSSPDCL",
+      "consumer_id": "1234567890",
+      "amount": 1250,
+      "due_date": "2026-04-15",
+      "paid_date": "2026-04-10",
+      "status": "paid"
+    }
+  ],
+  "rewards": [
+    {
+      "id": "rwd_001",
+      "type": "cashback",
+      "amount": 50,
+      "title": "Recharge Cashback",
+      "description": "₹50 cashback on mobile recharge",
+      "timestamp": "2026-04-08T10:00:00",
+      "claimed": true,
+      "claimed_at": "2026-04-08T10:05:00"
+    }
+  ],
+  "scratch_cards": [
+    {
+      "id": "sc_001",
+      "amount": 25,
+      "title": "Scratch & Win",
+      "description": "You won ₹25!",
+      "scratched": false,
+      "created_at": "2026-04-10T14:30:00"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "cnt_001",
+      "name": "Praneeth",
+      "phone": "+91-9876543210",
+      "upi_id": "praneeth@walletx",
+      "favorite": true
+    },
+    {
+      "id": "cnt_002",
+      "name": "Sailasya",
+      "phone": "+91-8765432109",
+      "upi_id": "sailasya@walletx",
+      "favorite": true
+    },
+    {
+      "id": "cnt_003",
+      "name": "Amit Kumar",
+      "phone": "+91-7654321098",
+      "upi_id": "amit@walletx",
+      "favorite": false
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_001",
+      "type": "transaction",
+      "title": "Money Received",
+      "message": "You received ₹5,000 from Praneeth",
+      "timestamp": "2026-04-10T14:30:00",
+      "read": false
+    },
+    {
+      "id": "notif_002",
+      "type": "reward",
+      "title": "Scratch Card Unlocked",
+      "message": "You have a new scratch card waiting!",
+      "timestamp": "2026-04-10T14:30:00",
+      "read": false
+    },
+    {
+      "id": "notif_003",
+      "type": "bill",
+      "title": "Bill Payment Due",
+      "message": "Your electricity bill of ₹1,250 is due on Apr 15",
+      "timestamp": "2026-04-09T09:00:00",
+      "read": true
+    }
+  ],
+  "merchants": [
+    {
+      "id": "mer_001",
+      "name": "Swiggy",
+      "category": "Food Delivery",
+      "qr_code": "SWIGGY001"
+    },
+    {
+      "id": "mer_002",
+      "name": "Zomato",
+      "category": "Food Delivery",
+      "qr_code": "ZOMATO001"
+    },
+    {
+      "id": "mer_003",
+      "name": "Amazon",
+      "category": "E-commerce",
+      "qr_code": "AMAZON001"
+    },
+    {
+      "id": "mer_004",
+      "name": "Flipkart",
+      "category": "E-commerce",
+      "qr_code": "FLIPKART001"
+    },
+    {
+      "id": "mer_005",
+      "name": "BigBasket",
+      "category": "Grocery",
+      "qr_code": "BIGBASKET001"
+    },
+    {
+      "id": "mer_006",
+      "name": "Blinkit",
+      "category": "Grocery",
+      "qr_code": "BLINKIT001"
+    }
+  ]
+}

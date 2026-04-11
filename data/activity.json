@@ -114,5 +114,40 @@
     "type": "wallet_created",
     "description": "Created new BTC wallet (WX-FF6E-7161)",
     "timestamp": "2026-04-10T22:40:39"
+  },
+  {
+    "id": "act_2b5fedb3",
+    "user_id": "usr_001",
+    "type": "login",
+    "description": "Logged in successfully",
+    "timestamp": "2026-04-11T10:58:22"
+  },
+  {
+    "id": "act_749c72be",
+    "user_id": "usr_001",
+    "type": "login",
+    "description": "Logged in successfully",
+    "timestamp": "2026-04-11T11:24:04"
+  },
+  {
+    "id": "act_dee63213",
+    "user_id": "usr_001",
+    "type": "login",
+    "description": "Logged in successfully",
+    "timestamp": "2026-04-11T11:43:51"
+  },
+  {
+    "id": "act_2fb66748",
+    "user_id": "usr_001",
+    "type": "login",
+    "description": "Logged in successfully",
+    "timestamp": "2026-04-11T12:00:09"
+  },
+  {
+    "id": "act_044fc9b7",
+    "user_id": "usr_001",
+    "type": "login",
+    "description": "Logged in successfully",
+    "timestamp": "2026-04-11T12:26:06"
   }
 ]
